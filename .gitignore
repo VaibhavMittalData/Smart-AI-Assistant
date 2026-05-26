@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables / Secrets
+.env
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+chroma_db/
